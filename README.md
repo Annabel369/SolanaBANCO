@@ -94,7 +94,7 @@ Edite `config/config.php` com suas credenciais:
 define('DB_HOST', 'localhost');
 define('DB_NAME', 'banco_solana');
 define('DB_USER', 'root');
-define('DB_PASS', 'sua_senha');
+define('DB_PASS', 'SUA_SENHA_AQUI');
 ```
 
 Configure os volumes Docker:
