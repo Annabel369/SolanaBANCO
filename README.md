@@ -205,7 +205,7 @@ https://explorer.solana.com/?cluster=devnet
 O sistema reutiliza a API `consulta.php` existente para execução de comandos Docker. A autenticação é via `apikey` gerada com:
 
 ```php
-$hash   = hash('sha256', 'banana', true);      // SHA256 binário
+$hash   = hash('sha256', 'SUA_SENHA_AQUI', true);      // SHA256 binário
 $key    = bin2hex(substr($hash, 0, 8));         // Primeiros 8 bytes em hex
 // Resultado: chave de 16 chars hexa
 ```
